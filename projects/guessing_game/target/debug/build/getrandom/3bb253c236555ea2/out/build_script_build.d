@@ -1,0 +1,5 @@
+D:\Desktop\Rust\projects\guessing_game\target\debug\build\getrandom/3bb253c236555ea2\out\build_script_build.d: C:\Users\anphuc\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.4.4\build.rs
+
+D:\Desktop\Rust\projects\guessing_game\target\debug\build\getrandom/3bb253c236555ea2\out\build_script_build.exe: C:\Users\anphuc\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.4.4\build.rs
+
+C:\Users\anphuc\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.4.4\build.rs:
